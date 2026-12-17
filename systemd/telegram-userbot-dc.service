@@ -1,0 +1,21 @@
+[Unit]
+Description=Dc's Telegram userbot (alt account, sudo from main)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Change dc / paths if your VM username or folder is different.
+User=dc
+WorkingDirectory=/home/dc/telegram-userbot-dc
+ExecStart=/home/dc/telegram-userbot-dc/venv/bin/python run.py
+Restart=on-failure
+RestartSec=10
+# Basic hardening: bot only needs its own folder.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/home/dc/telegram-userbot-dc
+
+[Install]
+WantedBy=multi-user.target

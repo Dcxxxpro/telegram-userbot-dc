@@ -1,0 +1,16 @@
+# Secrets — never commit these
+.env
+*.session
+*.session-journal
+# Local data
+*.db
+*.db-wal
+*.db-shm
+downloads/
+logs/
+*.log
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

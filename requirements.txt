@@ -1,0 +1,6 @@
+# Pinned main dependency. Everything else is Python standard library.
+Telethon==1.44.0
+# QR code images for .qr
+qrcode[pil]>=8.0,<9.0
+# YouTube download/stream resolving for .yta/.ytv/.play
+yt-dlp>=2025.1.1,<2027.0

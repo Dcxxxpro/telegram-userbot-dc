@@ -1,0 +1,3 @@
+# OPTIONAL voice-chat music. Also needs ffmpeg: sudo apt install ffmpeg
+# Install with: pip install -r requirements-vc.txt
+py-tgcalls>=2.0,<3.0
